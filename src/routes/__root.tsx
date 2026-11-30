@@ -35,11 +35,6 @@ const localBusinessSchema = {
   name: "Apex Global Net",
   url: SITE_URL,
   email: "hello@apexglobalnet.com",
-  address: {
-    "@type": "PostalAddress",
-    addressLocality: "Chandigarh",
-    addressCountry: "IN",
-  },
   telephone: PHONE_HREF.replace("tel:", ""),
 };
 

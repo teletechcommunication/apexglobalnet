@@ -72,7 +72,7 @@ function AdvertisingDisclosurePage() {
       <h2>9. Questions</h2>
       <p>If you have questions about our advertising or how we are compensated, contact us:</p>
       <ul>
-        <li>Apex Global Net Connect Assist, Chandigarh, India</li>
+        <li>Apex Global Net Connect Assist</li>
         <li>Email: hello@apexglobalnet.com</li>
         <li>Toll Free: {PHONE_DISPLAY}</li>
       </ul>

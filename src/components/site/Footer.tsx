@@ -1,5 +1,5 @@
 import { Link } from "@tanstack/react-router";
-import { Facebook, Instagram, Linkedin, Mail, MapPin, Phone, Twitter, Youtube } from "lucide-react";
+import { Facebook, Instagram, Linkedin, Mail, Phone, Twitter, Youtube } from "lucide-react";
 import { PHONE_DISPLAY, PHONE2_DISPLAY } from "@/lib/site";
 
 export function Footer() {
@@ -21,9 +21,7 @@ export function Footer() {
             <div className="mt-6 space-y-2.5 text-sm text-white/80">
               <div className="flex items-center gap-3"><Phone className="h-4 w-4 text-cyan-brand" /> Toll Free: {PHONE_DISPLAY}</div>
               <div className="flex items-center gap-3"><Phone className="h-4 w-4 text-cyan-brand" /> Toll Free: {PHONE2_DISPLAY}</div>
-              <div className="flex items-center gap-3"><Mail className="h-4 w-4 text-cyan-brand" /> hello@apexglobalnet.com</div>
-              <div className="flex items-center gap-3"><MapPin className="h-4 w-4 text-cyan-brand" /> Chandigarh, India</div>
-            </div>
+              <div className="flex items-center gap-3"><Mail className="h-4 w-4 text-cyan-brand" /> hello@apexglobalnet.com</div>            </div>
             <div className="mt-6 flex gap-2">
               {[Facebook, Twitter, Instagram, Linkedin, Youtube].map((Icon, i) => (
                 <a key={i} href="#" className="h-9 w-9 grid place-items-center rounded-full bg-white/10 hover:bg-cyan-brand hover:text-navy-deep transition-colors">
