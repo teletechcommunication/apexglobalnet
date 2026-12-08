@@ -1,7 +1,7 @@
 export const SITE_URL = "https://apexglobalnet.com";
 
-export const PHONE_DISPLAY = "(844) 425-8415";
-export const PHONE_HREF = "tel:+18444258415";
+export const PHONE_DISPLAY = "(833) 201-3846";
+export const PHONE_HREF = "tel:+18332013846";
 
 export function canonical(path: string) {
   return { rel: "canonical", href: `${SITE_URL}${path}` };
